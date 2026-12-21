@@ -1,1 +1,1 @@
-ghcr.io/ublue-os/bluefin:stable@sha256:af6966c9854d4289cef17c323c4e3d0afcb62bb602f6fe3d810cdd9d52bb4d37
+ghcr.io/ublue-os/bluefin:stable@sha256:e62fdf4cc121bb0fd307febaae90a1f4ceb56f5f6ff93e92cff5e829e11c335e
